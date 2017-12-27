@@ -1,5 +1,3 @@
-# Disabling Extension
-
 ## Temporarily Disable
 
 To temporarily disable the extension please follow these steps:
