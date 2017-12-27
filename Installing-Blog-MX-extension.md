@@ -1,5 +1,3 @@
-# Installing Blog MX extension
-
 Currently Blog MX extension can be installed only via composer. Follow these steps to install this extension on your store.
 
 1. Backup your store's database and web directory.
