@@ -1,5 +1,3 @@
-# Managing Categories
-
 Categories can be defined at **Content -> Blog MX -> Categories**. They are organized in hierarchical structure, as shown below:
 
 ![Category Structure](https://i.imgur.com/MNAR317.png)
