@@ -1,5 +1,3 @@
-# Getting Started
-
 Welcome to the **Blog MX** documentation.
 
 Here you will find everything you need to set up your **Blog** service with rich content.
