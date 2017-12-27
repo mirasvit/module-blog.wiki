@@ -2,10 +2,10 @@
 
 All configuration settings are located at **Content -> Blog MX -> Settings** section, and breaks into following subsections:
 * [**Appearance**](#appearance) - defines blog main page and articles appearance.
-* [**Display**](/guide/settings#display) - governs menu display options
-* [**Search Engine Optimization**](/guide/settings#search) - defines metadata, that can be used by search crawlers
-* [**Comments**](/guide/settings#comments) - governs possibility for customers to leave comments
-* [**Sharing**](/guide/settings#sharing) - allows to display social buttons on blog article pages
+* [**Display**](#display) - governs menu display options
+* [**Search Engine Optimization**](#search) - defines metadata, that can be used by search crawlers
+* [**Comments**](#comments) - governs possibility for customers to leave comments
+* [**Sharing**](#sharing) - allows to display social buttons on blog article pages
 
 <a name="appearance"></a>
 ## Appearance
