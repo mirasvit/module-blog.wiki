@@ -1,5 +1,3 @@
-# Configuration Settings
-
 All configuration settings are located at **Content -> Blog MX -> Settings** section, and breaks into following subsections:
 * [**Appearance**](#appearance) - defines blog main page and articles appearance.
 * [**Display**](#display) - governs menu display options
