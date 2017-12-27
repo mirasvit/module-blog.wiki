@@ -1,5 +1,3 @@
-# How to upgrade extension
-
 To upgrade the extension follow next steps:
 
 1. Backup your store's database and web directory.
