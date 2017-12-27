@@ -1,5 +1,3 @@
-# Managing Posts
-
 All blog posts (articles) are located at **Content -> Blog MX -> All Posts** section in grid, which provides the following information:
 * **ID** - ID of blog post.
 * **Title** - Title of the post.
