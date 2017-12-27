@@ -1,5 +1,3 @@
-# Quick Start
-
 Our Blog MX extension is a simple yet powerful extension, and its features work directly our-of-box. But there's more to tune-up for maximum performance.
 
 1. Start with creation of [**Category**](/mirasvit/module-blog/wiki/Managing-Categories) structure. It allows you to arrange your themes in sensical tree.
