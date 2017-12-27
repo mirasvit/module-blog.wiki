@@ -1,7 +1,7 @@
 # Configuration Settings
 
 All configuration settings are located at **Content -> Blog MX -> Settings** section, and breaks into following subsections:
-* [**Appearance**](/guide/settings#appearance) - defines blog main page and articles appearance.
+* [**Appearance**](#appearance) - defines blog main page and articles appearance.
 * [**Display**](/guide/settings#display) - governs menu display options
 * [**Search Engine Optimization**](/guide/settings#search) - defines metadata, that can be used by search crawlers
 * [**Comments**](/guide/settings#comments) - governs possibility for customers to leave comments
