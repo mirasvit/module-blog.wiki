@@ -29,9 +29,7 @@ This section acts as a sidebar, and contains base display options for this parti
 * **Categories** - allows to assign post to one or more categories. Read more about categories [here](/guide/categories).
 * **Store Views** - currently our extension does not allow to set store-dependent visibility, so here **All Store Views** is always shown.
 * **Tags** - tags, that should be associated with this article, and used for quick navigation.
-    %%% note
-     New tags are created on-the-fly, as you create them once - they will be available for all subsequent blog posts.
-    %%%
+>      New tags are created on-the-fly, as you create them once - they will be available for all subsequent blog posts.
 * **Author** - defines author of this blog post. Can be any of registered backend users.
 * **Featured Image** - defines image, that will be placed on the top of article, and on blog preview on category or main page.
 * **Alt** - alternative text, which should be shown, if **Featured Image** for some reason is unavailable.
