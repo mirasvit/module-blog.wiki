@@ -23,7 +23,7 @@ This section acts as a sidebar, and contains base display options for this parti
 * **Status** - current status of post. Possible values are:
     * **Draft** - default status. It defines status in-work, and such articles won't be displayed on frontend.
     * **Pending Review** - status of finished blog, but required for approval. For now it is merely a convenience value for filtering articles, ready for publishing.
-    * **Published ** - articles with this status will be shown on frontend after saving.
+    * **Published** - articles with this status will be shown on frontend after saving.
 * **Published on** - date, which should be displayed on article page as creation date. It defaults to date of actual creation of blog, but can be set manually.
 * **Pin post at the top** - marks this post as important, and displays it at the top of category or contents page regardless of publishing date.
 * **Categories** - allows to assign post to one or more categories. Read more about categories [here](/guide/categories).
