@@ -26,7 +26,7 @@ This section acts as a sidebar, and contains base display options for this parti
     * **Published** - articles with this status will be shown on frontend after saving.
 * **Published on** - date, which should be displayed on article page as creation date. It defaults to date of actual creation of blog, but can be set manually.
 * **Pin post at the top** - marks this post as important, and displays it at the top of category or contents page regardless of publishing date.
-* **Categories** - allows to assign post to one or more categories. Read more about categories [here](/guide/categories).
+* **Categories** - allows to assign post to one or more categories. Read more about categories [here](/mirasvit/module-blog/wiki/Managing-Categories).
 * **Store Views** - currently our extension does not allow to set store-dependent visibility, so here **All Store Views** is always shown.
 * **Tags** - tags, that should be associated with this article, and used for quick navigation.
 >      New tags are created on-the-fly, as you create them once - they will be available for all subsequent blog posts.
