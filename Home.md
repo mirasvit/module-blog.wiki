@@ -1,3 +1,5 @@
+> **Archived.** This wiki documents the old free `mirasvit/module-blog` 1.x (last release 1.0.43, October 2020), which is no longer maintained and does not support current Magento and PHP versions. The current Blog MX is a separate commercial extension: [product page](https://mirasvit.com/magento-2-extensions/blog.html), [user manual](https://mirasvit.com/manual/magento-2-blog-mx/).
+
 Welcome to the **Blog MX** documentation.
 
 Here you will find everything you need to set up your **Blog** service with rich content.

@@ -1,3 +1,5 @@
+**Archived module** - current docs: [Blog MX manual](https://mirasvit.com/manual/magento-2-blog-mx/)
+
 * **Getting Started**
     * [Installation](/mirasvit/module-blog/wiki/Installation)
     * [Quick Start](/mirasvit/module-blog/wiki/Quick-Start)
